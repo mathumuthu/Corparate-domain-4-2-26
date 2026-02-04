@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corporate IT Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{overflow-x:hidden;background:#f4f6f9}
+
+/* HEADER */
+ header{
+  position:fixed;top:0;width:100%;
+  background:#fff;display:flex;justify-content:space-between;
+  align-items:center;padding:18px 8%;z-index:999;
+  box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+.logo{font-size:28px;font-weight:800}
+.logo span{color:#ff6a00} 
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo img{
+  height:58px;
+  width:auto;
+}
+
+.logo h1{
+  font-size:26px;
+  font-weight:800;
+  letter-spacing:1px;
+  margin:0;
+  color:#222;
+}
+
+.logo h1 span{
+  color:#ff6a00; /* your theme orange */
+}
+
+nav{display:flex;gap:30px;align-items:center}
+nav a{text-decoration:none;color:#222;font-weight:500}
+
+/* Dropdown */
+.dropdown{position:relative}
+.dropdown-content{
+  position:absolute;top:40px;left:0;background:#fff;
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+  display:none;flex-direction:column;min-width:180px
+}
+.dropdown-content a{padding:10px 15px}
+.dropdown:hover .dropdown-content{display:flex}
+
+/* Hamburger */
+.menu-toggle{display:none;font-size:28px;cursor:pointer}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:
+  linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+  url('https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  display:flex;align-items:center;padding:0 8%;margin-top:80px;color:#fff;
+}
+.hero-content{max-width:650px}
+.hero h1{
+  font-size:54px;margin-bottom:20px;
+  animation:fadeSlide 1.5s ease forwards;
+}
+.hero p{
+  font-size:18px;margin-bottom:30px;
+  animation:fadeSlide 2s ease forwards;
+}
+.btn{
+  background:#ff6a00;color:#fff;padding:14px 34px;
+  text-decoration:none;border-radius:30px;
+  animation:pulse 2s infinite;
+}
+
+/* SERVICES */
+.services{padding:90px 8%;background:#fff}
+.services h2{text-align:center;margin-bottom:60px;font-size:36px}
+
+.grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+.card{
+  background:#f9fbff;padding:35px;border-radius:12px;
+  text-align:center;opacity:0;transform:translateY(40px);
+  transition:.6s;
+}
+.card i{
+  font-size:32px;color:#fff;
+  background:#ff6a00;width:70px;height:70px;
+  line-height:70px;border-radius:50%;margin-bottom:20px;
+}
+.card h3{margin-bottom:15px;color:#222}
+.card p{color:#555}
+
+/* Animations */
+@keyframes fadeSlide{
+  from{opacity:0;transform:translateY(60px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(255,106,0,.6)}
+  70%{box-shadow:0 0 0 20px rgba(255,106,0,0)}
+  100%{box-shadow:0 0 0 0 rgba(255,106,0,0)}
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  nav{
+    position:fixed;top:80px;right:-100%;
+    flex-direction:column;background:#fff;width:250px;height:100vh;
+    padding-top:40px;transition:.4s;
+  }
+  nav.active{right:0}
+  .menu-toggle{display:block}
+  .grid{grid-template-columns:1fr}
+  .hero h1{font-size:34px}
+}
+
+
+
+
+.bold-hero{
+  background:#ffffff;
+  padding:140px 8% 60px;
+}
+
+.bold-hero .line{
+  font-size:82px;
+  font-weight:800;
+  letter-spacing:2px;
+  line-height:1.05;
+  opacity:0;
+  transform:translateY(40px);
+  animation:reveal 1s forwards;
+}
+
+.bold-hero .line:nth-child(1){animation-delay:.2s}
+.bold-hero .line:nth-child(2){animation-delay:.6s}
+.bold-hero .line:nth-child(3){animation-delay:1s}
+
+.bold-hero .black{color:#222}
+.bold-hero .orange{color:#ff6a00}
+
+@keyframes reveal{
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .bold-hero .line{font-size:40px}
+}
+
+
+.brand-services{
+  padding:100px 8%;
+  background:#f7f9fc;
+  text-align:center;
+}
+
+.brand-services .title{
+  font-size:42px;
+  font-weight:800;
+  margin-bottom:15px;
+  letter-spacing:1px;
+}
+
+.brand-services .subtitle{
+  max-width:800px;
+  margin:0 auto 60px;
+  color:#555;
+}
+
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+  text-align:left;
+}
+
+.service-box{
+  background:#fff;
+  padding:30px;
+  border-radius:10px;
+  transition:.4s;
+  opacity:0;
+  transform:translateY(40px);
+}
+
+.service-box:hover{
+  transform:translateY(-10px);
+  box-shadow:0 15px 30px rgba(0,0,0,0.1);
+}
+
+.service-box .icon{
+  font-size:26px;
+  color:#ff6a00;
+  margin-bottom:15px;
+}
+
+.service-box h3{
+  margin-bottom:10px;
+  font-size:20px;
+}
+
+.service-box p{
+  color:#666;
+}
+
+/* Reveal animation */
+.show{
+  opacity:1 !important;
+  transform:translateY(0) !important;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .services-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+
+.portfolio{
+  padding:100px 8%;
+  background:#fff;
+}
+
+.portfolio-title{
+  font-size:60px;
+  font-weight:800;
+  margin-bottom:40px;
+}
+
+.filters{
+  margin-bottom:40px;
+}
+
+.filters button{
+  padding:10px 20px;
+  border:1px solid #222;
+  background:#fff;
+  margin-right:10px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.filters button.active,
+.filters button:hover{
+  background:#ff6a00;
+  color:#fff;
+  border-color:#ff6a00;
+}
+
+.portfolio-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.item{
+  overflow:hidden;
+  border-radius:10px;
+}
+
+.item img{
+  width:100%;
+  display:block;
+  transition:transform .5s;
+}
+
+.item:hover img{
+  transform:scale(1.1);
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .portfolio-grid{
+    grid-template-columns:1fr;
+  }
+  .portfolio-title{
+    font-size:36px;
+  }
+}
+
+.features{
+  padding:100px 8%;
+  background:#fff;
+}
+
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+}
+
+/* Card */
+.feature-card{
+  background:#fff;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+  transition:.4s;
+}
+
+.feature-card:hover{
+  transform:translateY(-8px);
+}
+
+/* Same image size */
+.f-img{
+  aspect-ratio:16/9;
+  overflow:hidden;
+}
+
+.f-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .6s;
+}
+
+.feature-card:hover .f-img img{
+  transform:scale(1.1);
+}
+
+/* Content */
+.f-content{
+  padding:25px;
+}
+
+.f-content h3{
+  margin-bottom:12px;
+}
+
+.f-content p{
+  color:#666;
+  margin-bottom:15px;
+}
+
+.f-content a{
+  color:#ff6a00;
+  font-weight:600;
+  text-decoration:none;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .features-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+.team-profile{
+  padding:100px 8%;
+  background:#f7f7f7;
+}
+
+.team-tabs{
+  text-align:center;
+  margin-bottom:50px;
+  font-weight:700;
+}
+
+.team-tabs span{
+  margin:0 20px;
+  cursor:pointer;
+  padding-bottom:8px;
+  border-bottom:2px solid transparent;
+}
+
+.team-tabs .active{
+  border-color:#ff6a00;
+  color:#ff6a00;
+}
+
+.member{
+  display:none;
+  align-items:center;
+  gap:60px;
+}
+
+.member.active{
+  display:flex;
+}
+
+.m-img{
+  flex:1;
+  text-align:center;
+}
+
+.m-img img{
+  width:320px;
+  height:320px;
+  object-fit:cover;
+  border-radius:50%;
+}
+
+.m-info{
+  flex:2;
+}
+
+.m-info h2{
+  margin-bottom:20px;
+}
+
+.social i{
+  margin-right:15px;
+  font-size:18px;
+  color:#666;
+  cursor:pointer;
+}
+
+.social i:hover{
+  color:#ff6a00;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .member{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+
+
+.skills-section{
+  background:url('https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=1600&q=80') center/cover no-repeat;
+  color:#fff;
+}
+
+.overlay{
+  background:rgba(0,0,0,0.75);
+  padding:90px 8%;
+}
+
+.skills-container{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+
+/* LEFT */
+.skill{margin-bottom:22px}
+
+.skill p{
+  margin-bottom:8px;
+  display:flex;
+  justify-content:space-between;
+  font-size:16px;
+}
+
+.bar{
+  height:8px;
+  background:#333;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.bar div{
+  height:100%;
+  width:0;
+  background:#ff6a00;
+  transition:2s ease;
+}
+
+/* RIGHT CIRCLES */
+.skills-right{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.circle{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  background:conic-gradient(#ff6a00 0deg, #333 0deg);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+}
+
+.inner{
+  text-align:center;
+}
+
+.inner h2{margin:0}
+
+/* ===== Responsive ===== */
+@media(max-width:992px){
+  .skills-container{
+    grid-template-columns:1fr;
+    gap:50px;
+  }
+}
+
+@media(max-width:600px){
+  .overlay{padding:60px 6%}
+  .circle{width:140px;height:140px}
+  .skill p{font-size:14px}
+}
+
+.quote-banner{
+  background:url('https://images.unsplash.com/photo-1483721310020-03333e577078?w=1600&q=80') center/cover no-repeat;
+  position:relative;
+}
+
+.quote-overlay{
+  background:rgba(0,0,0,0.65);
+  padding:120px 8%;
+}
+
+.quote-content{
+  max-width:1000px;
+}
+
+.quote-content h2{
+  color:#fff;
+  font-size:54px;
+  font-style:italic;
+  font-weight:500;
+  line-height:1.4;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:992px){
+  .quote-content h2{
+    font-size:36px;
+  }
+}
+
+@media(max-width:600px){
+  .quote-overlay{
+    padding:80px 6%;
+  }
+  .quote-content h2{
+    font-size:24px;
+  }
+}
+
+
+.site-footer{
+  background:#111;
+  color:#ddd;
+  position:relative;
+  overflow:hidden;
+}
+
+/* Animated top line */
+.footer-top-line{
+  height:4px;
+  background:linear-gradient(90deg,#ff6a00,#ff9a3c,#ff6a00);
+  background-size:200% 100%;
+  animation:moveLine 4s linear infinite;
+}
+
+@keyframes moveLine{
+  0%{background-position:0 0}
+  100%{background-position:200% 0}
+}
+
+.footer-container{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:40px;
+  padding:70px 8%;
+}
+
+.footer-col h3{
+  margin-bottom:18px;
+  color:#fff;
+}
+
+.footer-col p{
+  line-height:1.8;
+  margin-bottom:15px;
+}
+
+.footer-col ul{
+  list-style:none;
+  padding:0;
+}
+
+.footer-col ul li{
+  margin-bottom:10px;
+}
+
+.footer-col ul li a{
+  color:#bbb;
+  text-decoration:none;
+  transition:.3s;
+}
+
+.footer-col ul li a:hover{
+  color:#ff6a00;
+  padding-left:6px;
+}
+
+/* Social icons */
+.socials i{
+  margin-right:12px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.socials i:hover{
+  color:#ff6a00;
+  transform:translateY(-4px);
+}
+
+/* Newsletter */
+.newsletter{
+  display:flex;
+  margin-top:10px;
+}
+
+.newsletter input{
+  flex:1;
+  padding:10px;
+  border:none;
+  outline:none;
+}
+
+.newsletter button{
+  background:#ff6a00;
+  border:none;
+  padding:10px 16px;
+  color:#fff;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.newsletter button:hover{
+  background:#e25500;
+}
+
+.footer-bottom{
+  text-align:center;
+  padding:20px;
+  background:#0b0b0b;
+  font-size:14px;
+}
+
+/* Responsive */
+@media(max-width:992px){
+  .footer-container{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:600px){
+  .footer-container{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+  .newsletter{
+    flex-direction:column;
+    gap:10px;
+  }
+}
+/* Reveal animation */
+.footer-col{
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s ease;
+}
+.footer-col.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* Back to top */
+#backToTop{
+  position:fixed;
+  bottom:30px;
+  right:30px;
+  background:#ff6a00;
+  color:#fff;
+  border:none;
+  width:45px;
+  height:45px;
+  border-radius:50%;
+  cursor:pointer;
+  display:none;
+  z-index:999;
+  box-shadow:0 8px 20px rgba(0,0,0,0.3);
+  transition:.3s;
+}
+#backToTop:hover{
+  transform:translateY(-6px);
+}
+
+/* Social ripple */
+.socials i{
+  position:relative;
+  overflow:hidden;
+}
+.socials i::after{
+  content:'';
+  position:absolute;
+  width:10px;height:10px;
+  background:#ff6a00;
+  border-radius:50%;
+  top:50%;left:50%;
+  transform:translate(-50%,-50%) scale(0);
+  opacity:.4;
+  transition:.5s;
+}
+.socials i:hover::after{
+  transform:translate(-50%,-50%) scale(4);
+  opacity:0;
+}
+
+/* Newsletter pulse */
+.newsletter button{
+  animation:pulseBtn 2s infinite;
+}
+@keyframes pulseBtn{
+  0%{box-shadow:0 0 0 0 rgba(255,106,0,.6)}
+  70%{box-shadow:0 0 0 15px rgba(255,106,0,0)}
+  100%{box-shadow:0 0 0 0 rgba(255,106,0,0)}
+}
+
+/* Particles canvas */
+#footerParticles{
+  position:absolute;
+  bottom:0;
+  left:0;
+  width:100%;
+  height:200px;
+  pointer-events:none;
+}
+
+.social-icons{
+  display:flex;
+  gap:14px;
+}
+
+.social-icons a{
+  width:40px;
+  height:40px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#222;
+  color:#fff;
+  border-radius:50%;
+  transition:.4s;
+  position:relative;
+  overflow:hidden;
+}
+
+.social-icons a:hover{
+  background:#ff6a00;
+  transform:translateY(-6px);
+}
+
+/* Ripple effect */
+.social-icons a::after{
+  content:'';
+  position:absolute;
+  width:8px;height:8px;
+  background:#fff;
+  border-radius:50%;
+  opacity:.6;
+  transform:scale(0);
+  transition:.5s;
+}
+
+.social-icons a:hover::after{
+  transform:scale(8);
+  opacity:0;
+}
+
+</style>
+</head>
+
+
+<header><div class="logo">
+  <img src="Flame-shaped abstract logo design.png" alt="Stackly Logo">
+  <h1>STA<span>CKLY</span></h1>
+</div>
+
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <nav id="navMenu">
+    <div class="dropdown">
+      <a href="404.html">Home ▾</a>
+      <div class="dropdown-content">
+        <a href="404.html">Corporate Home</a>
+        <a href="404.html">IT Solutions</a>
+        <a href="404.html">Consulting</a>
+      </div>
+    </div>
+    <a href="404.html">About</a>
+    <a href="404.html">Services</a>
+    <a href="404.html">Blog</a>
+    <a href="404.html">Contact</a>
+    <a href="404.html">LOGIN</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Empowering Businesses With Smart Digital Solutions</h1>
+    <p>We help enterprises streamline operations, improve productivity, and accelerate growth through technology and innovation.</p>
+    <a href="404.html" class="btn">Our Services</a>
+  </div>
+</section>
+
+<section class="services">
+  <h2>Our Core Services</h2>
+  <div class="grid">
+    <div class="card"><i class="fa-solid fa-briefcase"></i><h3>Professional Solutions</h3><p>Reliable solutions tailored for growth.</p></div>
+    <div class="card"><i class="fa-solid fa-plug"></i><h3>Seamless Integration</h3><p>Smooth integration with existing systems.</p></div>
+    <div class="card"><i class="fa-solid fa-chart-line"></i><h3>Strategic Planning</h3><p>Technology aligned with business goals.</p></div>
+    <div class="card"><i class="fa-solid fa-database"></i><h3>Data Insights</h3><p>Analytics for better decision making.</p></div>
+    <div class="card"><i class="fa-solid fa-gears"></i><h3>Process Excellence</h3><p>Automation and workflow optimization.</p></div>
+    <div class="card"><i class="fa-solid fa-lightbulb"></i><h3>Innovative Approach</h3><p>Modern solutions to stay competitive.</p></div>
+  </div>
+</section>
+
+
+<section class="bold-hero">
+  <div class="container">
+    <h1 class="line black">THE</h1>
+    <h1 class="line orange">BOLD & FLAT THEME</h1>
+    <h1 class="line black">THAT MEANS BUSINESS</h1>
+  </div>
+</section>
+
+
+
+<section class="brand-services">
+  <div class="container">
+    <h2 class="title">BRANDING SERVICES</h2>
+    <p class="subtitle">
+      We ensure your business gets the strategic direction, modern design, and technical strength it needs to grow and succeed.
+    </p>
+
+    <div class="services-grid">
+
+      <div class="service-box">
+        <div class="icon"><i class="fa-solid fa-heart"></i></div>
+        <h3>Timeless Design</h3>
+        <p>Modern, clean and professional designs that represent your brand identity perfectly.</p>
+      </div>
+
+      <div class="service-box">
+        <div class="icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+        <h3>Easy Configuration</h3>
+        <p>Flexible systems that are easy to manage, update and scale as your business grows.</p>
+      </div>
+
+      <div class="service-box">
+        <div class="icon"><i class="fa-solid fa-bullseye"></i></div>
+        <h3>Precise Targeting</h3>
+        <p>Strategic solutions designed to reach the right audience and improve conversions.</p>
+      </div>
+
+      <div class="service-box">
+        <div class="icon"><i class="fa-solid fa-chart-column"></i></div>
+        <h3>Huge Analytics</h3>
+        <p>Advanced reporting and analytics to measure performance and business growth.</p>
+      </div>
+
+      <div class="service-box">
+        <div class="icon"><i class="fa-solid fa-user-gear"></i></div>
+        <h3>Tuned To Perfection</h3>
+        <p>Every process and feature is optimized to deliver smooth and efficient results.</p>
+      </div>
+
+      <div class="service-box">
+        <div class="icon"><i class="fa-solid fa-gear"></i></div>
+        <h3>Expressive Design</h3>
+        <p>Creative layouts combined with technology to make your business stand out.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="portfolio">
+  <div class="container">
+    <h2 class="portfolio-title">THE <br> PORTFOLIO</h2>
+
+    <div class="filters">
+      <button class="active" onclick="filterItems('all')">All</button>
+      <button onclick="filterItems('business')">Business</button>
+      <button onclick="filterItems('inspiration')">Inspiration</button>
+      <button onclick="filterItems('lifestyle')">Lifestyle</button>
+      <button onclick="filterItems('technology')">Technology</button>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <div class="item business">
+        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=80">
+      </div>
+
+      <div class="item technology">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80">
+      </div>
+
+      <div class="item inspiration">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=900&q=80">
+      </div>
+
+      <div class="item lifestyle">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80">
+      </div>
+
+      <div class="item business">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80">
+      </div>
+
+      <div class="item technology">
+        <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=900&q=80">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="features-grid">
+
+    <div class="feature-card">
+      <div class="f-img">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1600&q=80" alt="">
+      </div>
+      <div class="f-content">
+        <h3>Watch The Video</h3>
+        <p>Trust is built on the belief in the importance of each employee’s role, passion and enthusiasm.</p>
+        <a href="404.html">Play Video</a>
+      </div>
+    </div>
+
+    <div class="feature-card">
+      <div class="f-img">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=1600&q=80" alt="">
+      </div>
+      <div class="f-content">
+        <h3>Our Quality Work</h3>
+        <p>We deliver premium quality solutions with strong attention to detail and business goals.</p>
+        <a href="404.html">Learn more</a>
+      </div>
+    </div>
+
+    <div class="feature-card">
+      <div class="f-img">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600&q=80" alt="">
+      </div>
+      <div class="f-content">
+        <h3>Premium Products</h3>
+        <p>High performance products designed to support modern businesses and digital growth.</p>
+        <a href="404.html">Learn more</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="quote-banner">
+  <div class="quote-overlay">
+    <div class="quote-content">
+      <h2>
+        Two things are infinite: the universe and human stupidity,
+        and I'm not sure about the universe
+      </h2>
+    </div>
+  </div>
+</section>
+
+
+<!-- 
+<section class="skills-section">
+  <div class="skills-overlay">
+    <div class="skills-grid">
+
+       LEFT: Progress bars -->
+      <!-- <div class="skills-left">
+
+        <div class="bar">
+          <span>Web Design 87%</span>
+          <div class="progress"><div style="width:87%"></div></div>
+        </div>
+
+        <div class="bar">
+          <span>Logo Design 60%</span>
+          <div class="progress"><div style="width:60%"></div></div>
+        </div>
+
+        <div class="bar">
+          <span>Brand Marketing 70%</span>
+          <div class="progress"><div style="width:70%"></div></div>
+        </div>
+
+        <div class="bar">
+          <span>SEO Services 67%</span>
+          <div class="progress"><div style="width:67%"></div></div>
+        </div>
+
+        <div class="bar">
+          <span>Print Collateral 40%</span>
+          <div class="progress"><div style="width:40%"></div></div>
+        </div>
+
+      </div>
+
+      RIGHT: Circles -->
+      <!-- <div class="skills-right">
+        <div class="circle" data-percent="70">
+          <div class="inner">70%<br><small>Repeat Customers</small></div>
+        </div>
+
+        <div class="circle" data-percent="92">
+          <div class="inner">92%<br><small>Referral Work</small></div>
+        </div>
+      </div>
+
+    </div> -->
+  <!-- </div> --> 
+<!-- </section> --> 
+
+
+ <section class="team-profile">
+  <div class="team-tabs">
+    <span class="active" onclick="showMember(0)">Sharon Edward</span>
+    <span onclick="showMember(1)">Michael John</span>
+    <span onclick="showMember(2)">John Thompson</span>
+  </div> 
+
+  <div class="team-content">
+
+    <!-- Member 1 -->
+    <div class="member active">
+      <div class="m-img">
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=1000&q=80" alt="">
+      </div>
+      <div class="m-info">
+        <h2>About Sharon Edward</h2>
+        <p>Sharon is a senior business consultant with over 10 years of experience helping enterprises transform digitally and improve operational performance across industries.</p>
+        <!-- <div class="social">
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-linkedin-in"></i>
+          <i class="fa-brands fa-google"></i>
+        </div> -->
+      </div>
+    </div>
+
+    <!-- Member 2 -->
+    <div class="member">
+      <div class="m-img">
+        <img src="https://images.unsplash.com/photo-1557862921-37829c790f19?w=1000&q=80" alt="">
+      </div>
+      <div class="m-info">
+        <h2>About Michael John</h2>
+        <p>Michael specializes in IT strategy, software architecture, and scalable system design for modern digital businesses.</p>
+        <!-- <div class="social">
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-linkedin-in"></i>
+        </div> -->
+      </div>
+    </div>
+
+    <!-- Member 3 -->
+    <div class="member">
+      <div class="m-img">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=1000&q=80" alt="">
+      </div>
+      <div class="m-info">
+        <h2>About John Thompson</h2>
+        <p>John leads our analytics and research division, delivering insights that drive business growth and customer engagement.</p>
+        <!-- <div class="social">
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-linkedin-in"></i>
+        </div> -->
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="skills-section">
+  <div class="overlay">
+    <div class="skills-container">
+
+      <!-- LEFT : Progress Bars -->
+      <div class="skills-left">
+
+        <div class="skill">
+          <p>Web Design <span>87%</span></p>
+          <div class="bar"><div data-width="87"></div></div>
+        </div>
+
+        <div class="skill">
+          <p>Logo Design <span>60%</span></p>
+          <div class="bar"><div data-width="60"></div></div>
+        </div>
+
+        <div class="skill">
+          <p>Brand Marketing <span>70%</span></p>
+          <div class="bar"><div data-width="70"></div></div>
+        </div>
+
+        <div class="skill">
+          <p>SEO Services <span>67%</span></p>
+          <div class="bar"><div data-width="67"></div></div>
+        </div>
+
+        <div class="skill">
+          <p>Print Collateral <span>40%</span></p>
+          <div class="bar"><div data-width="40"></div></div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT : Circles -->
+      <div class="skills-right">
+        <div class="circle" data-percent="70">
+          <div class="inner">
+            <h2>70%</h2>
+            <small>Repeat Customers</small>
+          </div>
+        </div>
+
+        <div class="circle" data-percent="92">
+          <div class="inner">
+            <h2>92%</h2>
+            <small>Referral Work</small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<footer class="site-footer">
+
+  <div class="footer-top-line"></div>
+
+  <div class="footer-container">
+
+    <!-- About -->
+    <div class="footer-col">
+      <h3>About Company</h3>
+      <p>
+        We deliver modern digital solutions for businesses worldwide.
+        Our focus is on quality, performance and innovation.
+      </p>
+     <div class="social-icons">
+  <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+  <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+  <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+  <a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+</div>
+
+    </div>
+
+    <!-- Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="404.html">Home</a></li>
+        <li><a href="404.html">About Us</a></li>
+        <li><a href="404.html">Services</a></li>
+        <li><a href="404.html">Portfolio</a></li>
+        <li><a href="404.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h3>Our Services</h3>
+      <ul>
+        <li><a href="404.html">Web Design</a></li>
+        <li><a href="404.html">Branding</a></li>
+        <li><a href="404.html">SEO Services</a></li>
+        <li><a href="404.html">Marketing</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-col">
+      <h3>Newsletter</h3>
+      <p>Subscribe to get latest updates and news.</p>
+      <div class="newsletter">
+        <input type="email" placeholder="Your email">
+        <button>Subscribe</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 CorpTech. All rights reserved.
+  </div>
+<button id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+<canvas id="footerParticles"></canvas>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+<script>
+function toggleMenu(){
+  document.getElementById('navMenu').classList.toggle('active');
+}
+
+// reveal cards on scroll
+window.addEventListener('scroll',()=>{
+  document.querySelectorAll('.card').forEach(card=>{
+    const top = card.getBoundingClientRect().top;
+    if(top < window.innerHeight - 100){
+      card.style.opacity = 1;
+      card.style.transform = "translateY(0)";
+    }
+  });
+});
+
+
+
+
+
+window.addEventListener('scroll',()=>{
+  document.querySelectorAll('.service-box').forEach(box=>{
+    const top = box.getBoundingClientRect().top;
+    if(top < window.innerHeight - 80){
+      box.classList.add('show');
+    }
+  });
+});
+
+
+
+
+function filterItems(category){
+  const items = document.querySelectorAll('.item');
+  const buttons = document.querySelectorAll('.filters button');
+
+  buttons.forEach(btn=>btn.classList.remove('active'));
+  event.target.classList.add('active');
+
+  items.forEach(item=>{
+    if(category === 'all' || item.classList.contains(category)){
+      item.style.display = 'block';
+    } else {
+      item.style.display = 'none';
+    }
+  });
+}
+
+function showMember(index){
+  const members = document.querySelectorAll('.member');
+  const tabs = document.querySelectorAll('.team-tabs span');
+
+  members.forEach(m=>m.classList.remove('active'));
+  tabs.forEach(t=>t.classList.remove('active'));
+
+  members[index].classList.add('active');
+  tabs[index].classList.add('active');
+}
+
+
+
+
+function animateSkills(){
+  // Bars
+  document.querySelectorAll('.bar div').forEach(bar=>{
+    bar.style.width = bar.dataset.width + '%';
+  });
+
+  // Circles
+  document.querySelectorAll('.circle').forEach(circle=>{
+    let percent = circle.dataset.percent;
+    let deg = percent * 3.6;
+    circle.style.background =
+      `conic-gradient(#ff6a00 ${deg}deg, #333 ${deg}deg)`;
+  });
+}
+
+let triggered = false;
+window.addEventListener('scroll',()=>{
+  const section = document.querySelector('.skills-section');
+  const top = section.getBoundingClientRect().top;
+
+  if(top < window.innerHeight && !triggered){
+    animateSkills();
+    triggered = true;
+  }
+});
+
+
+// Reveal footer columns on scroll
+const fCols = document.querySelectorAll('.footer-col');
+window.addEventListener('scroll', ()=>{
+  fCols.forEach(col=>{
+    const top = col.getBoundingClientRect().top;
+    if(top < window.innerHeight - 60){
+      col.classList.add('show');
+    }
+  });
+});
+
+// Back to top
+const btn = document.getElementById('backToTop');
+window.addEventListener('scroll', ()=>{
+  btn.style.display = window.scrollY > 500 ? 'block' : 'none';
+});
+btn.onclick = ()=> window.scrollTo({top:0,behavior:'smooth'});
+
+// Footer particles
+const canvas = document.getElementById('footerParticles');
+const ctx = canvas.getContext('2d');
+canvas.width = window.innerWidth;
+canvas.height = 200;
+
+let particles = [];
+for(let i=0;i<40;i++){
+  particles.push({
+    x:Math.random()*canvas.width,
+    y:Math.random()*canvas.height,
+    r:Math.random()*2+1,
+    d:Math.random()*0.5
+  });
+}
+
+function draw(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  ctx.fillStyle="rgba(255,106,0,0.3)";
+  particles.forEach(p=>{
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+    ctx.fill();
+    p.y -= p.d;
+    if(p.y<0) p.y = canvas.height;
+  });
+  requestAnimationFrame(draw);
+}
+draw();
+
+
+
+
+</script>
+
+
+</body>
+</html>
